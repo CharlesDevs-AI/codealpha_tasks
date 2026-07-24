@@ -134,7 +134,7 @@ Successfully completed all assigned Cyber Security Internship tasks with proper 
 
 **Charles A**
 
-📧 Email: *(Add your email here)*
+📧 Email: *(charleschandru9676@gmail.com)*
 
 💼 LinkedIn: https://www.linkedin.com/in/acharles2005
 
